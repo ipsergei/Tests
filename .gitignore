@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+
+.venv/
+venv/
+env/
+
+.vscode/
+.idea/
+
+.approval_tests_temp/
