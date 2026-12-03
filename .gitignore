@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+
+.approval_tests_temp/
+
+.venv/
+venv/
+
+.vscode/
+.idea/
