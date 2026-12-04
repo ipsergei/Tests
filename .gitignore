@@ -1,0 +1,17 @@
+**/bin/
+**/obj/
+**/TestResults/
+
+bin/
+obj/
+
+TestResults/
+
+.vs/
+.vscode/
+
+*.user
+*.suo
+
+/coverage_before.xml
+/coverage_after.xml
